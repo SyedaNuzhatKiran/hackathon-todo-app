@@ -1,5 +1,7 @@
 # Todo List Manager - Phase I
 
+This is my first todo-app spec.
+
 A simple, in-memory Python console application for managing a todo list with basic CRUD operations.
 
 ## Features
